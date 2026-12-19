@@ -1,0 +1,21 @@
+// Copyright © 2026 Rick Beerendonk
+
+#![dialect(Rust)]
+
+fn main() {
+  let temperatures = vec![16, 18, 20];
+
+  // `iter` lends each element as a reference (`&i32`).
+  for temperature in temperatures.iter() {
+    println!("{temperature}");
+  }
+
+  // The vector still owns its elements.
+  println!("{}", temperatures.len());
+}
+
+// Output:
+// 16
+// 18
+// 20
+// 3
