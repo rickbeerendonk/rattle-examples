@@ -1,0 +1,19 @@
+// Copyright © 2026 Rick Beerendonk
+
+// `proofs/Lib.antt` picks a default tactic: a search for proofs that tries each goal.
+// For many functions that one line is the whole proof. Without it, every goal stays open:
+// error: `next` has goals that proofs/ doesn't answer
+//   goal overflow_add-result : (args.n + 1) < (2 ^ 32)
+//
+// `≡` means "is equal to".
+fn next(n: u32) -> u32
+  requires { n < 1000 }
+  ensures { result ≡ n + 1 }
+{
+  n + 1
+}
+
+#[unconfined]
+fn main() {
+  println!("{}", next(41)); // 42
+}

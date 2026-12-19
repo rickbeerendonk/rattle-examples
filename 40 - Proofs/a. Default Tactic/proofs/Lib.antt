@@ -1,0 +1,5 @@
+-- Copyright © 2026 Rick Beerendonk
+
+-- `auto` knows rules for whole numbers and for the lengths of lists.
+-- The name `default_tactic` is what makes it run.
+pub from Rattle.core.specs.Lemmas.Auto use auto as default_tactic
