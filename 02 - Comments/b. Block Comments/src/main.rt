@@ -1,0 +1,14 @@
+// Copyright © 2026 Rick Beerendonk
+
+#![dialect(Rust)]
+
+fn main() {
+  /*
+    A block comment
+    can have several lines.
+  */
+  println!("Anna"); // Anna
+
+  // It can also stand inside a line.
+  println!("{}", /* the age */ 42); // 42
+}
