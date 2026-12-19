@@ -1,0 +1,7 @@
+{
+  "editor.tabSize": 2,
+  // Rattle has no VS Code extension of its own. Its syntax is close to Rust.
+  "files.associations": {
+    "*.rt": "rust"
+  }
+}
