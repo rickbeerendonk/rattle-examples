@@ -1,0 +1,22 @@
+##################
+## Rattle Examples
+##################
+
+# Build output
+build/
+!/compilers/build/
+
+# Files that examples write
+output/
+
+# The compiler, its library and its proof files: 00 - Install puts them here
+/compilers/linux-x64/bin/
+/compilers/linux-x64/library/
+/compilers/linux-x64/proofs/
+/compilers/.download/
+
+[Tt]emp/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

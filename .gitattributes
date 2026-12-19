@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# The container reads these files, so they need LF on Windows too
+*.sh text eol=lf
+*.rt text eol=lf
+*.rs text eol=lf
+*.antt text eol=lf
