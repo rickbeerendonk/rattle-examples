@@ -1,0 +1,16 @@
+// Copyright © 2026 Rick Beerendonk
+
+#![dialect(Rust)]
+
+// The file `arguments.txt` holds the arguments of this example, one on each line.
+fn main() {
+  // The first argument is the path of the program itself.
+  for argument in std::env::args() {
+    println!("{argument}");
+  }
+}
+
+// Output:
+// build/program
+// Anna
+// Den Haag
