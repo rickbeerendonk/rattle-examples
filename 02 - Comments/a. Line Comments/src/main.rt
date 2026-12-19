@@ -1,0 +1,12 @@
+// Copyright © 2026 Rick Beerendonk
+
+#![dialect(Rust)]
+
+fn main() {
+  // The compiler skips the rest of the line after `//`.
+  // A comment can also follow code. In these examples it shows the output.
+  println!("Anna"); // Anna
+
+  // This line does not run:
+  // println!("Ben");
+}
