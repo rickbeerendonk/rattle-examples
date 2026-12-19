@@ -1,0 +1,12 @@
+// Copyright © 2026 Rick Beerendonk
+
+#![dialect(Rust)]
+
+//! Prints a greeting.
+//!
+//! `//!` documents the file that it is in, not the item that follows.
+//! It must stand before the first item.
+
+fn main() {
+  println!("Hello, Anna!"); // Hello, Anna!
+}
