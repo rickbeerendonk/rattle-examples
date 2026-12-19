@@ -1,0 +1,12 @@
+// Copyright © 2026 Rick Beerendonk
+
+#![dialect(Rust)]
+
+use std::process::ExitCode;
+
+// `ExitCode` has names for the usual results.
+fn main() -> ExitCode {
+  println!("Finished"); // Finished
+
+  ExitCode::SUCCESS // Exit code 0. `ExitCode::FAILURE` is 1.
+}
