@@ -5,5 +5,5 @@
 // Every program starts in the function `main`.
 fn main() {
   // `println!` prints one line. The `!` means that it is a macro, not a function.
-  println!("Hello, Anna!");
+  println!("Hello, Anna!"); // Hello, Anna!
 }
