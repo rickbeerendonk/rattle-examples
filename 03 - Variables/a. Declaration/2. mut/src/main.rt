@@ -1,0 +1,16 @@
+// Copyright © 2026 Rick Beerendonk
+
+#![dialect(Rust)]
+
+fn main() {
+  // `mut` allows a new value later.
+  let mut city = "Utrecht";
+  println!("{city}"); // Utrecht
+
+  city = "Delft";
+  println!("{city}"); // Delft
+
+  // The type can never change.
+  // error: expected `&str`, found `i32`
+  //city = 42;
+}
