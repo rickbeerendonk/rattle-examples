@@ -3,9 +3,10 @@
 #![dialect(Rust)]
 
 fn main() {
-  println!("Result: 42"); // Standard output: for the result of the program.
+  // Standard output: for the result of the program.
+  println!("Result: 42"); // Result: 42
 
   // Standard error: for messages to the user.
   // It stays visible when the output is sent to a file: program > result.txt
-  eprintln!("Warning: the list is empty");
+  eprintln!("Warning: the list is empty"); // Warning: the list is empty
 }
