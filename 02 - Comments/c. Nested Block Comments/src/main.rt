@@ -1,0 +1,14 @@
+// Copyright © 2026 Rick Beerendonk
+
+#![dialect(Rust)]
+
+fn main() {
+  // Block comments nest, unlike in C#.
+  // So you can switch off code that already has a block comment in it.
+  /*
+  println!("Anna"); /* the first name */
+  println!("Ben");
+  */
+
+  println!("Clara"); // Clara
+}
