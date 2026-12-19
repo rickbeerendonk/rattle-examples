@@ -1,0 +1,74 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Example",
+      "type": "process",
+      "command": "sh",
+      "args": [
+        "${workspaceFolder}/compilers/macos/rattle.sh",
+        "run",
+        "${file}"
+      ],
+      "windows": {
+        "command": "powershell.exe",
+        "args": [
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "${workspaceFolder}\\compilers\\windows\\rattle.ps1",
+          "run",
+          "${file}"
+        ]
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared",
+        "showReuseMessage": false,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Compile and run the example of the open file"
+    },
+    {
+      "label": "Prove Example",
+      "type": "process",
+      "command": "sh",
+      "args": [
+        "${workspaceFolder}/compilers/macos/rattle.sh",
+        "prove",
+        "${file}"
+      ],
+      "windows": {
+        "command": "powershell.exe",
+        "args": [
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "${workspaceFolder}\\compilers\\windows\\rattle.ps1",
+          "prove",
+          "${file}"
+        ]
+      },
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared",
+        "showReuseMessage": false,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Check the contracts and proofs of the example of the open file",
+      "group": "build"
+    }
+  ]
+}
