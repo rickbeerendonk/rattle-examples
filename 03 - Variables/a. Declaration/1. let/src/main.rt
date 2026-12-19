@@ -1,0 +1,14 @@
+// Copyright © 2026 Rick Beerendonk
+
+#![dialect(Rust)]
+
+fn main() {
+  // `let` gives a name to a value.
+  let city = "Utrecht";
+
+  println!("{city}"); // Utrecht
+
+  // A variable does not change, unless you ask for that with `mut`.
+  // error: a variable that isn't `mut` is assigned twice
+  //city = "Delft";
+}
