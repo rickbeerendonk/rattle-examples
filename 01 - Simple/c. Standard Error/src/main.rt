@@ -1,0 +1,11 @@
+// Copyright © 2026 Rick Beerendonk
+
+#![dialect(Rust)]
+
+fn main() {
+  println!("Result: 42"); // Standard output: for the result of the program.
+
+  // Standard error: for messages to the user.
+  // It stays visible when the output is sent to a file: program > result.txt
+  eprintln!("Warning: the list is empty");
+}
