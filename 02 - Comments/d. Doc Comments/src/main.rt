@@ -1,0 +1,12 @@
+// Copyright © 2026 Rick Beerendonk
+
+#![dialect(Rust)]
+
+/// The number of provinces in the Netherlands.
+///
+/// `///` documents the item that follows it. The text may contain Markdown.
+const PROVINCES: u8 = 12;
+
+fn main() {
+  println!("{PROVINCES}"); // 12
+}
