@@ -1,0 +1,24 @@
+// Copyright © 2026 Rick Beerendonk
+
+#![dialect(Rust)]
+
+// Keywords of Rattle:
+//   as        async     await     break     const     continue  crate     do
+//   dyn       else      ensures   enum      extern    false     final     fn
+//   for       ghost     if        impl      in        let       loop      match
+//   mod       move      mut       pub       ref       requires  return    self
+//   Self      static    struct    super     trait     true      type      unsafe
+//   use       where     while
+//
+// `ensures`, `final`, `ghost` and `requires` are not keywords in Rust.
+//
+// Reserved words, without a meaning yet:
+//   abstract  become    box       gen       macro     override  priv      try
+//   typeof    unsized   virtual   yield
+
+fn main() {
+  // With `r#` in front, a keyword can be a name.
+  let r#type = "train";
+
+  println!("{}", r#type); // train
+}
