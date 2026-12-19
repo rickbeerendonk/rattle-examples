@@ -1,0 +1,11 @@
+// Copyright © 2026 Rick Beerendonk
+
+#![dialect(Rust)]
+
+// `main` may return its exit code as a `u8`. Rust does not allow this.
+// 0 means success. Another number means that something went wrong.
+fn main() -> u8 {
+  println!("Stopped with exit code 3"); // Stopped with exit code 3
+
+  3 // No semicolon: this is the value that `main` returns.
+}
